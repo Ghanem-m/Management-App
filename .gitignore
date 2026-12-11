@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+data/
+runtime/
+vendor/
+dist/
+*.zip
+.env*
